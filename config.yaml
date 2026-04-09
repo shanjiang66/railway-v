@@ -8,7 +8,7 @@ inbounds:
   protocol: vless
   settings:
     clients:
-    - id: "acdf1a9d-693b-4b1a-ae16-6bde03ab7f60"
+    - id: "384d0bd2-28aa-4a0b-9518-0926818c2868"
     decryption: "none"
   streamSettings:
     network: ws
